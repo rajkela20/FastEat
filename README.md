@@ -1,12 +1,10 @@
-# Getting Started with Create React App
+# FastEat - your favorite site for finding various recipes!
 
-In the project directory, you can run:
+## How does it work? 
 
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
+It's pretty simple. First off the site is made by me and 2 of my friends for our university project. 
+All you have to do is search for your favorite recipe, select a specific ingredient and you will get various recipes.
+The function to save the recipes is also available, for it you will have to register to the site, where after registering you will see that you have unlock the option to favorite a recipe for later.
 
 
 
